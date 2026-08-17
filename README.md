@@ -1,5 +1,7 @@
+
+
 # Image Classification with CIFAR-10 dataset
-This notebooks have the purpose to use Convolutional Neural Network (TensorFlow2) and Conventionals Models like Random Forest, Logistic Regression, KNN and SVM to classify images from the [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) DATA SET.
+This notebooks have the purpose to use Convolutional Neural Network (TensorFlow2) and Conventional Models like Random Forest, Logistic Regression, KNN and SVM to classify images from the [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html) DATA SET.
 
 This project was done together with my friend [Francisca Hernandez Piña](https://github.com/panchyh97).
 
